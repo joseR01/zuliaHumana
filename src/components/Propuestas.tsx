@@ -13,13 +13,13 @@ export default function Propuestas({
   loading = false,
 }: PropuestasProps) {
   return (
-    <section id="propuestas" className="py-16 md:py-24 bg-zulia-white">
+    <section id="propuestas" className="py-16 md:py-24 bg-zulia-white cursor-pointer">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-zulia-blue mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-zulia-blue mb-4 animate-slide-up">
             Propuestas
           </h2>
-          <p className="text-zulia-gray-dark max-w-xl mx-auto">
+          <p className="text-zulia-gray-dark max-w-xl mx-auto animate-slide-up animation-delay-100">
             Conoce las iniciativas que estamos impulsando para transformar el
             Zulia.
           </p>
@@ -29,13 +29,15 @@ export default function Propuestas({
           <PropuestaSkeletonGrid count={6} />
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {propuestas.map((propuesta) => (
+            {propuestas.map((propuesta, index) => (
               <article
                 key={propuesta.id}
                 className={
                 'bg-zulia-gray-light rounded-xl overflow-hidden shadow-md ' +
-                'hover:shadow-xl transition-shadow duration-300 group flex flex-col'
+                'hover:shadow-2xl transition-all duration-300 group flex flex-col ' +
+                'animate-scale-in'
               }
+              style={{ animationDelay: `${200 + index * 100}ms` }}
               >
                 <div className="overflow-hidden">
                   <img
@@ -43,7 +45,7 @@ export default function Propuestas({
                     alt={propuesta.title}
                     className={
                     'w-full h-48 object-cover ' +
-                    'group-hover:scale-105 transition-transform duration-300'
+                    'group-hover:scale-110 transition-transform duration-500 ease-out'
                   }
                   />
                 </div>

@@ -6,25 +6,25 @@ interface PropuestaSkeletonGridProps {
 export default function PropuestaSkeleton() {
   return (
     <article className="bg-zulia-gray-light rounded-xl overflow-hidden shadow-md animate-pulse">
-      {/* Imagen placeholder */}
-      <div className="w-full h-48 bg-zulia-gray" />
+      {/* Imagen placeholder con shimmer */}
+      <div className="w-full h-48 bg-zulia-gray animate-shimmer" />
 
       {/* Contenido placeholder */}
       <div className="p-5 space-y-3">
         {/* Fecha */}
-        <div className="h-3 bg-zulia-gray rounded w-20" />
+        <div className="h-3 bg-zulia-gray rounded w-20 animate-shimmer animation-delay-100" />
 
         {/* Título */}
-        <div className="h-5 bg-zulia-gray rounded w-3/4" />
+        <div className="h-5 bg-zulia-gray rounded w-3/4 animate-shimmer animation-delay-200" />
 
         {/* Descripción línea 1 */}
-        <div className="h-3 bg-zulia-gray rounded w-full" />
+        <div className="h-3 bg-zulia-gray rounded w-full animate-shimmer animation-delay-300" />
 
         {/* Descripción línea 2 */}
-        <div className="h-3 bg-zulia-gray rounded w-5/6" />
+        <div className="h-3 bg-zulia-gray rounded w-5/6 animate-shimmer animation-delay-400" />
 
         {/* "Leer más" */}
-        <div className="h-3 bg-zulia-gray rounded w-16 mt-4" />
+        <div className="h-3 bg-zulia-gray rounded w-16 mt-4 animate-shimmer animation-delay-500" />
       </div>
     </article>
   );

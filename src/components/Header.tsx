@@ -45,7 +45,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-md">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-md animate-slide-down">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo - Izquierda */}
@@ -113,7 +113,7 @@ export default function Header() {
 
         {/* Menú móvil */}
         {isMenuOpen && (
-          <nav className="md:hidden pb-4 border-t border-zulia-blue/10">
+          <nav className="md:hidden pb-4 border-t border-zulia-blue/10 animate-slide-down">
             <div className="flex flex-col gap-2 pt-3">
               {navLinks.map((link) => (
                 <a

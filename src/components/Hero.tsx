@@ -24,11 +24,14 @@ export default function Hero({
         'text-zulia-white overflow-hidden'
       }
     >
-      {/* Imagen de fondo */}
+      {/* Imagen de fondo con parallax sutil */}
       <img
         src={heroBg}
         alt=""
-        className="absolute inset-0 w-full h-full object-cover translate-y-[80px]"
+        className={
+          'absolute inset-0 w-full h-full object-cover translate-y-[80px] ' +
+          'will-change-transform'
+        }
       />
       {/* Overlay degradado */}
       <div className="absolute inset-0 bg-gradient-to-r from-zulia-blue-dark via-zulia-blue/80 to-zulia-blue/60" />
@@ -53,7 +56,8 @@ export default function Hero({
         <h1
           className={
             'text-4xl md:text-5xl lg:text-6xl font-bold ' +
-            'mb-6 leading-tight tracking-tight'
+            'mb-6 leading-tight tracking-tight ' +
+            'animate-slide-up'
           }
         >
           {title}
@@ -61,7 +65,8 @@ export default function Hero({
         <p
           className={
             'text-lg md:text-xl text-zulia-gray-light ' +
-            'max-w-2xl  mb-8 leading-relaxed'
+            'max-w-2xl mb-8 leading-relaxed ' +
+            'animate-slide-up animation-delay-200'
           }
         >
           {subtitle}
@@ -71,8 +76,9 @@ export default function Hero({
           className={
             'inline-block bg-zulia-yellow text-black font-semibold ' +
             'text-sm md:text-base px-8 py-3 rounded-lg ' +
-            'hover:bg-zulia-yellow-hover transition-colors duration-200 ' +
-            'shadow-lg hover:shadow-xl'
+            'hover:bg-zulia-yellow-hover transition-all duration-300 ' +
+            'shadow-lg hover:shadow-xl hover:scale-105 ' +
+            'animate-slide-up animation-delay-400'
           }
         >
           {ctaText}

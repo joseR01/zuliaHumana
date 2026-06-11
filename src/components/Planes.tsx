@@ -45,22 +45,24 @@ export default function Planes({ plans = defaultPlans }: PlanesProps) {
     <section id="planes" className="py-16 md:py-24 bg-zulia-gray-light cursor-pointer">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-zulia-blue mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-zulia-blue mb-4 animate-slide-up">
             Nuestros Planes
           </h2>
-          <p className="text-zulia-gray-dark max-w-xl mx-auto">
+          <p className="text-zulia-gray-dark max-w-xl mx-auto animate-slide-up animation-delay-100">
             Tres pilares fundamentales para el desarrollo del estado Zulia.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {plans.map((plan) => (
+          {plans.map((plan, index) => (
             <article
               key={plan.id}
               className={
                 'bg-zulia-white rounded-xl overflow-hidden shadow-md ' +
-                'hover:shadow-xl transition-shadow duration-300 group'
+                'hover:shadow-2xl transition-all duration-300 group ' +
+                'animate-scale-in'
               }
+              style={{ animationDelay: `${200 + index * 150}ms` }}
             >
               <div className="overflow-hidden">
                 <img
@@ -68,7 +70,7 @@ export default function Planes({ plans = defaultPlans }: PlanesProps) {
                   alt={plan.title}
                   className={
                     'w-full h-48 object-cover ' +
-                    'group-hover:scale-105 transition-transform duration-300'
+                    'group-hover:scale-110 transition-transform duration-500 ease-out'
                   }
                 />
               </div>

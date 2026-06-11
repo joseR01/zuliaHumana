@@ -35,6 +35,23 @@
     "modificar componente Propuestas para que cada card sea un Link a /propuesta/:id",
     "mantener el diseño existente y colores del proyecto"
   ],
+  "status": "done"
+},
+{
+  "id": 3,
+  "name": "typography_animations_css",
+  "title": "Mejorar tipografía, tamaños de letra, estilo CSS y agregar animaciones",
+  "description": "Importar fuente Inter desde Google Fonts, mejorar jerarquía tipográfica, agregar animaciones CSS para entrada de elementos, hover effects y transiciones de página",
+  "acceptance": [
+    "Importar fuente Inter desde Google Fonts en index.css",
+    "Definir animaciones CSS keyframes: fadeIn, slideUp, slideInLeft, scaleIn, pulse, shimmer",
+    "Agregar utility classes animadas: animate-fade-in, animate-slide-up, animate-slide-in-left, animate-scale-in",
+    "Agregar animaciones de entrada a Hero, Header, Planes, Propuestas, PropuestaDetalle y Footer",
+    "Agregar efectos hover mejorados en cards de Planes y Propuestas",
+    "Mejorar animación de shimmer en Skeleton",
+    "Incluir prefers-reduced-motion para accesibilidad",
+    "NO instalar dependencias adicionales"
+  ],
   "status": "in_progress"
 }
   ]
