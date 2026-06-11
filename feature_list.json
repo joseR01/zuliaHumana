@@ -1,0 +1,26 @@
+{
+  "project": "notes-cli",
+  "description": "tareas para realizar una pagina web zulia humana",
+  "rules": {
+    "one_feature_at_a_time": true,
+    "require_tests_to_close": false,
+    "valid_status": ["pending", "in_progress", "done", "blocked"]
+  },
+  "features": [
+{
+  "id": 1,
+  "name": "full_auth_system_implementation",
+  "title": "implementacion de los estilos basicos y el laout de la pagina web",
+  "description": "Desarrollo completo de la arquitectura de home, con el layout de menu, hero, body y footer con estilos globales css",
+  "acceptance": [
+    "crear los estilos globales usando tailwind, azul rgb(5 63 121), blanco rgb(255 255 255), amarillo rgb(250 175 59) y gris rgb(207 211 214) para implementar los colores en la pagina web , tipografica sans-s serif(limpia y legible)",
+    "crea los estilos para el layout adactativo para diferentes dispositivos, footer y hero color de fondo azul con degradado, y letras blancas",
+    "el body de color blaco, utilizando amarillo para los colores de botonos cuando esten el hero o footer, y azul cuando este en el body con el fondo en blanco",
+    "utiliza entre el blanco y gris para dar profundidad a los elementos de la pagina web, como tarjetas, modales o secciones destacadas",
+    "crea el layout, con un menu superiror con el logo a la derecha y botones a la izquierda, despues el hero debajo del menu, despues los planes 3 card con imagenes y una tutulo debajo de la imagen, despues propuesta que son publicaciones representadas por una cards, que llevan imagen, titulo, y descripcion minima, y un footer que diga leer mas. y de ultimo el footer",
+    "crea skeletons para las vistas  las propuesta ya que es una lista de publicaciones se cargan dinamicamente,"
+  ],
+  "status": "in_progress"
+}
+  ]
+}
