@@ -20,6 +20,21 @@
     "crea el layout, con un menu superiror con el logo a la derecha y botones a la izquierda, despues el hero debajo del menu, despues los planes 3 card con imagenes y una tutulo debajo de la imagen, despues propuesta que son publicaciones representadas por una cards, que llevan imagen, titulo, y descripcion minima, y un footer que diga leer mas. y de ultimo el footer",
     "crea skeletons para las vistas  las propuesta ya que es una lista de publicaciones se cargan dinamicamente,"
   ],
+  "status": "done"
+},
+{
+  "id": 2,
+  "name": "react_router_propuestas",
+  "title": "React Router con rutas dinámicas para propuestas",
+  "description": "Instalar React Router y crear rutas dinámicas para que cada propuesta tenga su propia URL con imagen, título y descripción detallada",
+  "acceptance": [
+    "instalar react-router-dom en el proyecto",
+    "configurar BrowserRouter en main.tsx",
+    "crear ruta dinámica /propuesta/:id para vista detallada",
+    "crear componente PropuestaDetalle con imagen, título y descripción detallada",
+    "modificar componente Propuestas para que cada card sea un Link a /propuesta/:id",
+    "mantener el diseño existente y colores del proyecto"
+  ],
   "status": "in_progress"
 }
   ]

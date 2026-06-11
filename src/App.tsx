@@ -1,5 +1,6 @@
 /** Layout principal de la página Zulia Humana: Header, Hero, Planes, Propuestas, Footer. */
 import { useState, useEffect } from 'react';
+import { Routes, Route } from 'react-router-dom';
 import {
   Header,
   Hero,
@@ -7,6 +8,7 @@ import {
   Propuestas,
   Footer,
 } from './components';
+import PropuestaDetalle from './components/PropuestaDetalle';
 
 function App() {
   const [isLoading, setIsLoading] = useState<boolean>(true);
@@ -22,20 +24,21 @@ function App() {
 
   return (
     <div className="min-h-screen bg-zulia-white font-sans">
-      {/* Menú superior */}
-      <Header />
-
-      {/* Hero */}
-      <Hero />
-
-      {/* Planes - 3 cards */}
-      <Planes />
-
-      {/* Propuestas - Lista dinámica con skeleton */}
-      <Propuestas loading={isLoading} />
-
-      {/* Footer */}
-      <Footer />
+      <Routes>
+        <Route
+          path="/"
+          element={
+            <>
+              <Header />
+              <Hero />
+              <Planes />
+              <Propuestas loading={isLoading} />
+              <Footer />
+            </>
+          }
+        />
+        <Route path="/propuesta/:id" element={<PropuestaDetalle />} />
+      </Routes>
     </div>
   );
 }

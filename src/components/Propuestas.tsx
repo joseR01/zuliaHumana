@@ -1,71 +1,7 @@
 /** Sección de propuestas con cards dinámicas: imagen, título, descripción mínima y "leer más". */
+import { Link } from 'react-router-dom';
 import { PropuestaSkeletonGrid } from './Skeleton';
-
-import lagoImg from '../assets/proyecto_lago.png';
-import transporteImg from '../assets/proyecto_transporte_publico.png';
-import viviendaImg from '../assets/proyecto_vivienda.png';
-import agroImg from '../assets/proyecto_agro.png';
-
-interface Propuesta {
-  id: number;
-  title: string;
-  description: string;
-  imageUrl: string;
-  date: string;
-}
-
-const defaultPropuestas: Propuesta[] = [
-  {
-    id: 1,
-    title: 'Plan de Recuperación del Lago de Maracaibo',
-    description:
-      'Estrategia integral para la descontaminación ' +
-      'y recuperación ecológica del Lago de Maracaibo.',
-    imageUrl: lagoImg,
-    date: '10 Jun 2026',
-  },
-  {
-    id: 2,
-    title: 'Red de Transporte Público Eléctrico',
-    description:
-      'Implementación de una red de autobuses eléctricos ' +
-      'para conectar las principales zonas del estado.',
-    imageUrl: transporteImg,
-    date: '08 Jun 2026',
-  },
-  {
-    id: 3,
-    title: 'Programa de Vivienda Digna',
-    description:
-      'Construcción de viviendas accesibles para familias zulianas en situación de vulnerabilidad.',
-    imageUrl: viviendaImg,
-    date: '05 Jun 2026',
-  },
-  {
-    id: 4,
-    title: 'Fortalecimiento del Agro Zuliano',
-    description:
-      'Créditos blandos y asistencia técnica para agricultores y ganaderos de la región.',
-    imageUrl: agroImg,
-    date: '01 Jun 2026',
-  },
-  {
-    id: 5,
-    title: 'Centros Culturales Comunitarios',
-    description:
-      'Creación de espacios culturales en cada municipio para fomentar las artes y tradiciones.',
-    imageUrl: 'https://placehold.co/400x300/053F79/FFFFFF?text=Cultura',
-    date: '28 May 2026',
-  },
-  {
-    id: 6,
-    title: 'Seguridad Ciudadana Integral',
-    description:
-      'Plan de modernización de cuerpos policiales con tecnología y capacitación.',
-    imageUrl: 'https://placehold.co/400x300/053F79/FFFFFF?text=Seguridad',
-    date: '25 May 2026',
-  },
-];
+import { type Propuesta, defaultPropuestas } from '../data/propuestas';
 
 interface PropuestasProps {
   propuestas?: Propuesta[];
@@ -101,7 +37,6 @@ export default function Propuestas({
                 'hover:shadow-xl transition-shadow duration-300 group flex flex-col'
               }
               >
-                {/* Imagen */}
                 <div className="overflow-hidden">
                   <img
                     src={propuesta.imageUrl}
@@ -113,7 +48,6 @@ export default function Propuestas({
                   />
                 </div>
 
-                {/* Contenido */}
                 <div className="p-5 flex flex-col flex-1">
                   <span className="text-xs text-black mb-2">
                     {propuesta.date}
@@ -125,16 +59,15 @@ export default function Propuestas({
                     {propuesta.description}
                   </p>
 
-                  {/* Footer "Leer más" */}
-                  <a
-                    href="#"
+                  <Link
+                    to={`/propuesta/${propuesta.id}`}
                     className={
                     'inline-block text-zulia-blue font-semibold text-sm ' +
                     'hover:text-zulia-yellow transition-colors duration-200 mt-auto'
                   }
                   >
                     Leer más →
-                  </a>
+                  </Link>
                 </div>
               </article>
             ))}
